@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0093/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 藥師如來觀行儀軌法
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n0923.xml
+    old_id: T19n0923
+hash: sha256:00dbe3233e4b823b78417a93610c5b1de3d2d55d8de1ecf13ff393c89a5e43c4

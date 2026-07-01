@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6j0093/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0093/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 藥師如來觀行儀軌法
+  identifiers:
+    krp: KR6j0093
+    cbeta: T19n0923
+    cbeta_old_id: T19n0923
+    authorityid: CA0003698
+    json_key: T0923
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n0923.xml
+    old_id: T19n0923
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0093_000-T.yaml, hash: 'sha256:00dbe3233e4b823b78417a93610c5b1de3d2d55d8de1ecf13ff393c89a5e43c4'}
+  - {seq: 1, filename: KR6j0093_001-T.yaml, hash: 'sha256:00b7b2f2b565de0451d038082093125e0a365ee4ebafffddc40cb796f8000a85'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0093_000-T.markers.yaml, hash: 'sha256:06460b2ca8fb65feaf10683647469dd3af8302e70d9bac975bb385cb414aa461'}
+  - {seq: 1, role: markers, filename: assets/KR6j0093_001-T.markers.yaml, hash: 'sha256:6e572954cdbf5677918a7c06889e6efd961d8d8f15e8d3810c64e560fd9e4be8'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0093_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 7753
+  label: 藥師如來觀行儀軌法一卷
+  type: juan
+  level: 1
+hash: sha256:dc8f8d5ca0057e143cd4037f8828dcd1652cd671e5a5035a780fdbb5eff9584b
