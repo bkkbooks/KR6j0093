@@ -28,9 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0093_000.yaml, hash: 'sha256:00dbe3233e4b823b78417a93610c5b1de3d2d55d8de1ecf13ff393c89a5e43c4'}
-  - {seq: 1, filename: KR6j0093_001.yaml, hash: 'sha256:2fc53cd4209cc688aa8e9831cdafb2df4b97dd287edd80dfe7b6b6dc7cd0d0cf'}
+  - {seq: 1, filename: KR6j0093_001.yaml, hash: 'sha256:00b7b2f2b565de0451d038082093125e0a365ee4ebafffddc40cb796f8000a85'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0093_001.markers.yaml, hash: 'sha256:75859b1bb64b36b98ca1a5ea4413bb6ba228fae5943344931a46c0baff86e818'}
+  - {seq: 0, role: markers, filename: assets/KR6j0093_000.markers.yaml, hash: 'sha256:14174884c260c6384f98a3f3545c519713d2dbda1ad6cf18aee58ad32dc41519'}
+  - {seq: 1, role: markers, filename: assets/KR6j0093_001.markers.yaml, hash: 'sha256:8778786f3342a831077e2674f93b21e49cb95b540a936b45dd3d345ab70ff28f'}
 table_of_contents:
 - ref:
     seq: 1
@@ -42,7 +43,4 @@ table_of_contents:
   label: 藥師如來觀行儀軌法一卷
   type: juan
   level: 1
-hash: sha256:d223e391177e23a75b65caee9994c64361299efa25a98ed9d89f55aceec9b459
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:8123dc49ba4ee577f94e83b1145f21551f8293b30f2d6ac6df507bd3a0b7319d
