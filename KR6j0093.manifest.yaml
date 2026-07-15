@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0093/v1
 canonical_location: https://kanripo.org/bkk/KR6j0093/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 藥師如來觀行儀軌法
   identifiers:
@@ -28,10 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0093_000.yaml, hash: 'sha256:00dbe3233e4b823b78417a93610c5b1de3d2d55d8de1ecf13ff393c89a5e43c4'}
-  - {seq: 1, filename: KR6j0093_001.yaml, hash: 'sha256:00b7b2f2b565de0451d038082093125e0a365ee4ebafffddc40cb796f8000a85'}
+  - {seq: 1, filename: KR6j0093_001.yaml, hash: 'sha256:1af93b1b6a771995d433c9b5d3b98a13642b50666c0b83e2949e5ebade1569bf'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0093_000.markers.yaml, hash: 'sha256:14174884c260c6384f98a3f3545c519713d2dbda1ad6cf18aee58ad32dc41519'}
-  - {seq: 1, role: markers, filename: assets/KR6j0093_001.markers.yaml, hash: 'sha256:8778786f3342a831077e2674f93b21e49cb95b540a936b45dd3d345ab70ff28f'}
+  - {seq: 1, role: markers, filename: assets/KR6j0093_001.markers.yaml, hash: 'sha256:71afb1b5b2cc0798252d98b370743d5ed020c3738b7ba16cabfbaf2cabda53b5'}
 table_of_contents:
 - ref:
     seq: 1
@@ -43,4 +43,7 @@ table_of_contents:
   label: 藥師如來觀行儀軌法一卷
   type: juan
   level: 1
-hash: sha256:8123dc49ba4ee577f94e83b1145f21551f8293b30f2d6ac6df507bd3a0b7319d
+hash: sha256:ac574d3fcd066f0e9d5da82cd6d307f29058d3d84682606db6129c532658414e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
